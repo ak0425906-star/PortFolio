@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amal Krishna | Developer & Growth Technologist</title>
+    <meta name="description" content="Portfolio of Amal Krishna — Marketing & Customer Success Executive at Cosmasol, full-stack developer, and BSc Computer Science graduate.">
+    <meta name="keywords" content="Amal Krishna, developer, marketing, CRM, customer success, portfolio, React, TypeScript, Kerala">
+    <meta name="author" content="Amal Krishna">
+    <meta property="og:title" content="Amal Krishna | Developer & Growth Technologist">
+    <meta property="og:description" content="Bridging technology and business growth. CRM systems, marketing automation, and full-stack web development.">
+    <meta property="og:type" content="website">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/@phosphor-icons/web@2.0.3"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="cursor-glow" id="cursorGlow"></div>
+    <canvas id="particleCanvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <a href="#hero" class="nav-logo"><span class="logo-bracket">&lt;</span>AK<span class="logo-bracket">/&gt;</span></a>
+        <div class="nav-links" id="navLinks">
+            <a href="#about" class="nav-link">About</a>
+            <a href="#skills" class="nav-link">Skills</a>
+            <a href="#projects" class="nav-link">Projects</a>
+            <a href="#services" class="nav-link">Services</a>
+            <a href="#experience" class="nav-link">Experience</a>
+            <a href="#education" class="nav-link">Education</a>
+            <a href="#contact" class="nav-link">Contact</a>
+        </div>
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+            <i class="ph ph-circle-half-tilt"></i>
+        </button>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation"><span></span><span></span><span></span></button>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero" id="hero">
+        <div class="hero-content">
+            <div class="hero-badge"><span class="badge-dot"></span>Open to Opportunities</div>
+            <h1 class="hero-name">
+                <span class="hero-greeting">Hi there, I'm</span>
+                <span class="hero-title">
+                    <span class="name-text">Amal</span>
+                    <span class="name-text accent">Krishna</span>
+                </span>
+            </h1>
+            <div class="hero-role">
+                <span class="role-static">I build </span>
+                <span class="role-dynamic" id="typingText"></span>
+                <span class="typing-cursor">|</span>
+            </div>
+            <p class="hero-description">
+                I'm a <strong>Marketing & Customer Success Executive</strong> at Cosmasol and <strong>BSc Computer Science</strong> graduate 
+                who bridges technology and business growth. From CRM systems and marketing automation to 
+                full-stack web applications — I deliver solutions that scale businesses and delight users.
+            </p>
+            <div class="hero-cta">
+                <a href="#projects" class="btn btn-primary"><i class="ph ph-rocket-launch"></i>View My Work</a>
+                <a href="#contact" class="btn btn-outline"><i class="ph ph-envelope-simple"></i>Hire Me</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number" data-target="10">0</span><span class="stat-plus">+</span>
+                    <span class="stat-label">Projects Built</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number" data-target="1">0</span><span class="stat-plus">+</span>
+                    <span class="stat-label">Years Experience</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number" data-target="5">0</span><span class="stat-plus">+</span>
+                    <span class="stat-label">Languages Spoken</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="hero-orb">
+                <div class="orb-ring ring-1"></div>
+                <div class="orb-ring ring-2"></div>
+                <div class="orb-ring ring-3"></div>
+                <div class="orb-core"></div>
+            </div>
+        </div>
+        <a href="#about" class="scroll-indicator"><span>Scroll</span><i class="ph ph-caret-double-down"></i></a>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag"><i class="ph ph-user"></i> About Me</span>
+                <h2 class="section-title">Engineering Solutions That <span class="gradient-text">Make an Impact</span></h2>
+                <p class="section-subtitle">I don't just write code — I architect experiences that solve real business problems and delight users.</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-card glass-card">
+                    <div class="about-icon"><i class="ph ph-code"></i></div>
+                    <h3>Full-Stack Engineering</h3>
+                    <p>Architecting end-to-end web applications with <strong>React, TypeScript, Node.js</strong>, and cloud-native backends. From database schema to pixel-perfect UIs — I own the entire stack.</p>
+                </div>
+                <div class="about-card glass-card">
+                    <div class="about-icon"><i class="ph ph-chart-line-up"></i></div>
+                    <h3>Marketing & Growth</h3>
+                    <p>Driving customer acquisition and retention through <strong>CRM systems, marketing automation</strong>, and data-driven strategies. From lead nurturing to customer lifecycle management — building systems that scale revenue.</p>
+                </div>
+                <div class="about-card glass-card">
+                    <div class="about-icon"><i class="ph ph-cpu"></i></div>
+                    <h3>Systems & IoT</h3>
+                    <p>Building intelligent hardware-software integrations with <strong>Arduino, embedded sensors</strong>, and real-time data pipelines. From smart toll booths to automated infrastructure.</p>
+                </div>
+                <div class="about-card glass-card">
+                    <div class="about-icon"><i class="ph ph-brain"></i></div>
+                    <h3>AI Integration</h3>
+                    <p>Leveraging <strong>machine learning models and LLM APIs</strong> (Gemini, Groq) to build intelligent features — from document generation engines to ML-powered verification systems.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section section-alt" id="skills">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag"><i class="ph ph-stack"></i> Tech Stack</span>
+                <h2 class="section-title">Technologies I <span class="gradient-text">Work With</span></h2>
+                <p class="section-subtitle">A modern toolkit refined through building real-world, production-grade applications.</p>
+            </div>
+            <div class="skills-container">
+                <div class="skill-category">
+                    <h3 class="skill-category-title"><i class="ph ph-browser"></i> Frontend</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">React.js</span>
+                        <span class="skill-tag">TypeScript</span>
+                        <span class="skill-tag">JavaScript (ES6+)</span>
+                        <span class="skill-tag">HTML5 / CSS3</span>
+                        <span class="skill-tag">React Native</span>
+                        <span class="skill-tag">Tailwind CSS</span>
+                        <span class="skill-tag">Responsive Design</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3 class="skill-category-title"><i class="ph ph-database"></i> Backend & Data</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Node.js</span>
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">REST API Design</span>
+                        <span class="skill-tag">Supabase</span>
+                        <span class="skill-tag">PostgreSQL</span>
+                        <span class="skill-tag">Neon.tech</span>
+                        <span class="skill-tag">Authentication & RBAC</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3 class="skill-category-title"><i class="ph ph-wrench"></i> DevOps & Tools</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Git & GitHub</span>
+                        <span class="skill-tag">VS Code</span>
+                        <span class="skill-tag">Vercel</span>
+                        <span class="skill-tag">Render</span>
+                        <span class="skill-tag">Figma</span>
+                        <span class="skill-tag">Arduino / IoT</span>
+                        <span class="skill-tag">CI/CD Pipelines</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3 class="skill-category-title"><i class="ph ph-megaphone"></i> Marketing & CRM</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">CRM Systems</span>
+                        <span class="skill-tag">Marketing Automation</span>
+                        <span class="skill-tag">Meta Business Suite</span>
+                        <span class="skill-tag">Email Campaigns</span>
+                        <span class="skill-tag">SEO Optimization</span>
+                        <span class="skill-tag">Customer Lifecycle</span>
+                        <span class="skill-tag">Software QA Testing</span>
+                        <span class="skill-tag">HIPAA Compliance</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section" id="projects">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag"><i class="ph ph-folder-notch-open"></i> Portfolio</span>
+                <h2 class="section-title">Projects That <span class="gradient-text">Deliver Results</span></h2>
+                <p class="section-subtitle">Each project represents a real-world problem solved with scalable architecture and thoughtful design.</p>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card glass-card featured">
+                    <div class="project-badge">Featured</div>
+                    <div class="project-header">
+                        <div class="project-icon"><i class="ph ph-graduation-cap"></i></div>
+                        <div class="project-links"><a href="https://github.com/ak0425906-star" target="_blank" rel="noopener" aria-label="GitHub"><i class="ph ph-github-logo"></i></a></div>
+                    </div>
+                    <h3 class="project-title">LIPIKA — Educational Management Platform</h3>
+                    <p class="project-desc">Enterprise-grade education platform featuring <strong>role-based dashboards</strong> (Student/Teacher/Admin), real-time assignment tracking, <strong>ML-powered document verification</strong>, and comprehensive analytics. Built with a custom REST API backend deployed on Render with Neon.tech PostgreSQL.</p>
+                    <div class="project-impact"><i class="ph ph-chart-line-up"></i> 3 user roles • 48 tested workflows • ML verification pipeline</div>
+                    <div class="project-tech"><span>React</span><span>TypeScript</span><span>Supabase</span><span>Python ML</span><span>PostgreSQL</span><span>REST API</span></div>
+                </div>
+
+                <div class="project-card glass-card">
+                    <div class="project-header">
+                        <div class="project-icon"><i class="ph ph-file-doc"></i></div>
+                        <div class="project-links"><a href="https://github.com/ak0425906-star" target="_blank" rel="noopener" aria-label="GitHub"><i class="ph ph-github-logo"></i></a></div>
+                    </div>
+                    <h3 class="project-title">DocForge — AI Document Generator</h3>
+                    <p class="project-desc">Self-hosted AI system that converts <strong>natural language prompts</strong> into professional Word, PowerPoint, Excel & PDF documents. Uses free LLM APIs (Gemini/Groq) with a premium dark-themed chat interface and persistent history.</p>
+                    <div class="project-impact"><i class="ph ph-lightning"></i> 4 output formats • Free AI APIs • Unlimited generation</div>
+                    <div class="project-tech"><span>React</span><span>Gemini AI</span><span>Node.js</span><span>Office.js</span></div>
+                </div>
+
+                <div class="project-card glass-card">
+                    <div class="project-header">
+                        <div class="project-icon"><i class="ph ph-car"></i></div>
+                        <div class="project-links"><a href="https://github.com/ak0425906-star/IoT_based_Toll_Booth_Management" target="_blank" rel="noopener" aria-label="GitHub"><i class="ph ph-github-logo"></i></a></div>
+                    </div>
+                    <h3 class="project-title">Smart Toll Booth — IoT Automation</h3>
+                    <p class="project-desc">Hardware-software IoT system automating <strong>toll collection on national highways</strong> using RFID sensors, Arduino microcontrollers, and a real-time web dashboard for monitoring transactions and vehicle flow.</p>
+                    <div class="project-impact"><i class="ph ph-cpu"></i> RFID integration • Real-time monitoring • Automated billing</div>
+                    <div class="project-tech"><span>Arduino</span><span>IoT Sensors</span><span>HTML/JS</span><span>RFID</span></div>
+                </div>
+
+                <div class="project-card glass-card">
+                    <div class="project-header">
+                        <div class="project-icon"><i class="ph ph-pill"></i></div>
+                        <div class="project-links"><a href="https://github.com/ak0425906-star/Medicine-Information-System" target="_blank" rel="noopener" aria-label="GitHub"><i class="ph ph-github-logo"></i></a></div>
+                    </div>
+                    <h3 class="project-title">MedInfo — Medicine Lookup System</h3>
+                    <p class="project-desc">Healthcare web app enabling users to <strong>search any medicine</strong> and instantly retrieve dosage, side effects, interactions, and usage guidelines via integrated pharmaceutical APIs.</p>
+                    <div class="project-impact"><i class="ph ph-magnifying-glass"></i> Instant search • Drug interaction data • Mobile responsive</div>
+                    <div class="project-tech"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>REST API</span></div>
+                </div>
+
+                <div class="project-card glass-card">
+                    <div class="project-header">
+                        <div class="project-icon"><i class="ph ph-device-mobile"></i></div>
+                        <div class="project-links"><a href="https://github.com/ak0425906-star/React-Native" target="_blank" rel="noopener" aria-label="GitHub"><i class="ph ph-github-logo"></i></a></div>
+                    </div>
+                    <h3 class="project-title">Cross-Platform Mobile Apps</h3>
+                    <p class="project-desc">Collection of <strong>React Native applications</strong> targeting both iOS and Android with native performance. Exploring component architecture, navigation patterns, and platform-specific APIs.</p>
+                    <div class="project-impact"><i class="ph ph-devices"></i> iOS + Android • Native performance • Shared codebase</div>
+                    <div class="project-tech"><span>React Native</span><span>JavaScript</span><span>Expo</span><span>Mobile</span></div>
+                </div>
+
+                <div class="project-card glass-card">
+                    <div class="project-header">
+                        <div class="project-icon"><i class="ph ph-flask"></i></div>
+                        <div class="project-links"><a href="https://github.com/ak0425906-star/Project" target="_blank" rel="noopener" aria-label="GitHub"><i class="ph ph-github-logo"></i></a></div>
+                    </div>
+                    <h3 class="project-title">Python Research Projects</h3>
+                    <p class="project-desc">Academic research projects spanning <strong>data structures, algorithm optimization</strong>, and applied computer science. Practical implementations of theoretical concepts with performance benchmarking.</p>
+                    <div class="project-impact"><i class="ph ph-exam"></i> Algorithm analysis • Data modeling • Performance testing</div>
+                    <div class="project-tech"><span>Python</span><span>Data Structures</span><span>Algorithms</span></div>
+                </div>
+            </div>
+            <div class="projects-cta">
+                <a href="https://github.com/ak0425906-star" target="_blank" rel="noopener" class="btn btn-outline"><i class="ph ph-github-logo"></i>View All on GitHub</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section section-alt" id="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag"><i class="ph ph-briefcase"></i> Services</span>
+                <h2 class="section-title">How I Can <span class="gradient-text">Help You</span></h2>
+                <p class="section-subtitle">End-to-end digital services from concept to deployment, tailored for startups and growing businesses.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card glass-card">
+                    <div class="service-number">01</div>
+                    <div class="service-icon"><i class="ph ph-layout"></i></div>
+                    <h3>Web Development</h3>
+                    <p>Custom responsive web apps with React, TypeScript, and modern backends. From MVPs to production-ready SaaS platforms with auth, dashboards, and APIs.</p>
+                </div>
+                <div class="service-card glass-card">
+                    <div class="service-number">02</div>
+                    <div class="service-icon"><i class="ph ph-paint-brush"></i></div>
+                    <h3>UI/UX Design</h3>
+                    <p>Conversion-focused interface design with Figma prototyping, responsive layouts, and micro-animations. Designs that look premium and perform even better.</p>
+                </div>
+                <div class="service-card glass-card">
+                    <div class="service-number">03</div>
+                    <div class="service-icon"><i class="ph ph-video-camera"></i></div>
+                    <h3>Video Production</h3>
+                    <p>Professional video editing, motion graphics, and content production for product demos, social reels, and brand storytelling that drives engagement.</p>
+                </div>
+                <div class="service-card glass-card">
+                    <div class="service-number">04</div>
+                    <div class="service-icon"><i class="ph ph-bug"></i></div>
+                    <h3>QA & Testing</h3>
+                    <p>Comprehensive software testing — functional, integration, and performance. Systematic test case design with detailed documentation and regression analysis.</p>
+                </div>
+                <div class="service-card glass-card">
+                    <div class="service-number">05</div>
+                    <div class="service-icon"><i class="ph ph-chart-line-up"></i></div>
+                    <h3>Growth & Marketing</h3>
+                    <p>Data-driven digital marketing strategies including SEO, social media management, product positioning, and content marketing that scales your online presence.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience -->
+    <section class="section" id="experience">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag"><i class="ph ph-briefcase"></i> Experience</span>
+                <h2 class="section-title">Where I've <span class="gradient-text">Worked</span></h2>
+                <p class="section-subtitle">From intern to executive — a track record of growth, impact, and cross-functional delivery.</p>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item glass-card">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">May 2026 — Present</span>
+                        <h3>Marketing & Customer Success Executive</h3>
+                        <p class="timeline-place"><i class="ph ph-buildings"></i> Cosmasol — Trivandrum, Kerala</p>
+                        <p class="timeline-desc">Managing CRM systems and marketing automation workflows. Executing email campaigns, customer engagement strategies, and lead conversion processes. Collaborating with marketing and product teams to enhance customer experience.</p>
+                        <div class="timeline-highlights">
+                            <span><i class="ph ph-check-circle"></i> CRM Management</span>
+                            <span><i class="ph ph-check-circle"></i> Marketing Automation</span>
+                            <span><i class="ph ph-check-circle"></i> Customer Lifecycle</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item glass-card">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">Jan 2026 — Apr 2026</span>
+                        <h3>Technical Operations — Growth & Sales Systems</h3>
+                        <p class="timeline-place"><i class="ph ph-buildings"></i> Cosmasol — Kerala, India</p>
+                        <p class="timeline-desc">Managed website updates, technical optimizations, and CRM setup. Supported sales team with outreach tools, email configuration, and marketing automation workflows. Troubleshot platform issues and improved operational efficiency.</p>
+                    </div>
+                </div>
+                <div class="timeline-item glass-card">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">Apr 2025 — Feb 2026</span>
+                        <h3>Software Tester & Web Development Intern</h3>
+                        <p class="timeline-place"><i class="ph ph-buildings"></i> Cosmasol — Thiruvananthapuram</p>
+                        <p class="timeline-desc">Built and updated website pages, conducted manual testing, created test case documentation, and collaborated with developers to ensure product quality. Contributed to product research, competitor analysis, and campaign planning.</p>
+                        <div class="timeline-highlights">
+                            <span><i class="ph ph-check-circle"></i> Software Testing</span>
+                            <span><i class="ph ph-check-circle"></i> Web Development</span>
+                            <span><i class="ph ph-check-circle"></i> Product Strategy</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item glass-card">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">Jul 2025 — Feb 2026</span>
+                        <h3>Freelance Social Media Manager</h3>
+                        <p class="timeline-place"><i class="ph ph-globe"></i> AestheticForum.info — New York, US (Remote)</p>
+                        <p class="timeline-desc">Created and managed social media content for a medical aesthetics brand. Handled posting and scheduling using Meta Business Suite, tracked performance metrics, and supported branding efforts.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education -->
+    <section class="section section-alt" id="education">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag"><i class="ph ph-graduation-cap"></i> Education</span>
+                <h2 class="section-title">Academic <span class="gradient-text">Foundation</span></h2>
+                <p class="section-subtitle">A strong academic base in computer science, complemented by industry certifications.</p>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item glass-card">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2023 — 2026</span>
+                        <h3>B.Sc. Computer Science</h3>
+                        <p class="timeline-place"><i class="ph ph-graduation-cap"></i> Mar Ivanios College (Autonomous), Thiruvananthapuram</p>
+                        <p class="timeline-desc">Core coursework in data structures, algorithms, database management, computer networks, and software engineering. Focus on full-stack development, IoT systems, and AI/ML applications.</p>
+                        <div class="timeline-highlights">
+                            <span><i class="ph ph-check-circle"></i> Full-Stack Development</span>
+                            <span><i class="ph ph-check-circle"></i> IoT & Embedded Systems</span>
+                            <span><i class="ph ph-certificate"></i> HIPAA Compliance Certified</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item glass-card">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2020 — 2023</span>
+                        <h3>High School — Science with Computer</h3>
+                        <p class="timeline-place"><i class="ph ph-graduation-cap"></i> Mathews Mar Athanasius Residential Central School</p>
+                        <p class="timeline-desc">Completed secondary and higher secondary education with a focus on Science and Computer Science.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="edu-extras">
+                <div class="edu-extra-group">
+                    <h4><i class="ph ph-translate"></i> Languages</h4>
+                    <div class="skill-tags">
+                        <span class="skill-tag">English <small>(Professional)</small></span>
+                        <span class="skill-tag">Malayalam <small>(Native)</small></span>
+                        <span class="skill-tag">German <small>(Elementary)</small></span>
+                        <span class="skill-tag">Tamil <small>(Working)</small></span>
+                        <span class="skill-tag">Hindi <small>(Working)</small></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section section-alt" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag"><i class="ph ph-chat-circle-dots"></i> Contact</span>
+                <h2 class="section-title">Let's Build <span class="gradient-text">Something Great</span></h2>
+                <p class="section-subtitle">Whether you need a developer, a designer, or a creative problem-solver — I'd love to hear about your project.</p>
+            </div>
+            <div class="contact-grid">
+                <a href="https://github.com/ak0425906-star" target="_blank" rel="noopener" class="contact-card glass-card" id="contact-github">
+                    <i class="ph ph-github-logo"></i>
+                    <span class="contact-label">GitHub</span>
+                    <span class="contact-value">ak0425906-star</span>
+                </a>
+                <a href="https://linkedin.com/in/amalkrishna24" target="_blank" rel="noopener" class="contact-card glass-card" id="contact-linkedin">
+                    <i class="ph ph-linkedin-logo"></i>
+                    <span class="contact-label">LinkedIn</span>
+                    <span class="contact-value">amalkrishna24</span>
+                </a>
+                <a href="mailto:amalkrishna2452005@gmail.com" class="contact-card glass-card" id="contact-email">
+                    <i class="ph ph-envelope-simple"></i>
+                    <span class="contact-label">Email</span>
+                    <span class="contact-value">amalkrishna2452005@gmail.com</span>
+                </a>
+                <a href="tel:+918547199656" class="contact-card glass-card" id="contact-phone">
+                    <i class="ph ph-phone"></i>
+                    <span class="contact-label">Phone</span>
+                    <span class="contact-value">+91 8547199656</span>
+                </a>
+                <a href="#" class="contact-card glass-card" id="contact-location">
+                    <i class="ph ph-map-pin"></i>
+                    <span class="contact-label">Based In</span>
+                    <span class="contact-value">Alappuzha, Kerala 🇮🇳</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <a href="#hero" class="footer-logo"><span class="logo-bracket">&lt;</span>AK<span class="logo-bracket">/&gt;</span></a>
+                <p class="footer-text">Crafted with precision by Amal Krishna</p>
+                <div class="footer-socials">
+                    <a href="https://github.com/ak0425906-star" target="_blank" rel="noopener" aria-label="GitHub"><i class="ph ph-github-logo"></i></a>
+                    <a href="https://linkedin.com/in/amalkrishna24" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="ph ph-linkedin-logo"></i></a>
+                </div>
+            </div>
+            <p class="footer-copy">&copy; 2026 Amal Krishna. All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
